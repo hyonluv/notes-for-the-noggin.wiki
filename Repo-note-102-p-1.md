@@ -13,6 +13,10 @@ What are the two ways for spies to alter a computer’s hardware?
 
 How were investigators able to trace the chips back to the source?
 
+
+
+## Things I want to know more about
+
 ① **A Chinese military unit designed and manufactured microchips as small as**
 **a sharpened pencil tip. Some of the chips were built to look like signal conditioning couplers, and they incorporated memory, networking capability, and sufficient processing power for an attack.**
 **## Things I want to know more about**
