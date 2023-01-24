@@ -1,7 +1,7 @@
 Welcome to the notes-for-the-noggin wiki!
 
 
-# ## CHina spy chip 
+# ## China's spy chip 
 
 How is a hardware hack different than a software hack? 
 
